@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and editor files
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Never commit Codex user data or repair backups
+backups/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.jsonl
+.codex-global-state.json*
+config.toml
+*.log
+repair-manifest*.json
+

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-thread-repair"
+version = "0.1.0"
+description = "Backup-first diagnostics and recovery for missing Codex desktop threads on Windows"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Codex Thread Repair contributors"}]
+keywords = ["codex", "recovery", "sqlite", "windows"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3.11",
+]
+
+[project.scripts]
+codex-thread-repair = "codex_repair.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
